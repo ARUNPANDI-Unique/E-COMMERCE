@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>E-Commerce</h1>
+      <div class="toolbar">
+        <div class="controls">
+          <div class="chip active" data-cat="all">All</div>
+          <div class="chip" data-cat="beauty">Beauty</div>
+          <div class="chip" data-cat="fragrances">Fragrances</div>
+          <div class="chip" data-cat="groceries">Groceries</div>
+          <div class="chip" data-cat="furniture">Furniture</div>
+        </div>
+        <input id="search" class="search" placeholder="Search products...">
+        <select id="sort">
+          <option value="popular">Most Popular</option>
+          <option value="price-asc">Price: Low → High</option>
+          <option value="price-desc">Price: High → Low</option>
+        </select>
+        <button id="themeToggle" class="btn small">🌙 Theme</button>
+        <button id="cartBtn" class="btn small">🛒 Cart (<span id="cartCount">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="stats" class="stats">Loading products…</div>
+    <div id="productGrid" class="grid"></div>
+  </main>
+  <div id="modal" class="modal">
+    <div class="modal-card">
+      <button id="closeModal" class="close-btn">×</button>
+      <h3 id="modalTitle"></h3>
+      <div class="modal-body">
+        <img id="modalImage" alt="Product image">
+        <p id="modalPrice"></p>
+        <p id="modalCategory"></p>
+        <p id="modalDesc"></p>
+        <button id="addToCart" class="btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+  <div id="cartPanel" class="cart-panel">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="closeCart" class="close-btn">×</button>
+    </div>
+    <ul id="cartItems"></ul>
+    <div class="cart-footer">
+      <p>Total: $<span id="cartTotal">0</span></p>
+      <button class="btn checkout">Checkout</button>
+    </div>
+  </div>
+
+  <footer>
+   
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
